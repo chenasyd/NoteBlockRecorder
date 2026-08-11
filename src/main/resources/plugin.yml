@@ -1,0 +1,16 @@
+name: NoteBlockRecorder
+version: ${project.version}
+main: org.tanberg.noteblockrecorder.NoteBlockRecorder
+api-version: "1.21"
+authors: [ LorgeN ]
+
+commands:
+  record:
+    description: Start/stop recording note block events
+    permission: noteblockrecorder.record
+  play:
+    description: Start/stop playback of a recorded song
+    permission: noteblockrecorder.play
+  convert:
+    description: Convert JSON recordings to Open Note Block Studio (.nbs) format
+    permission: noteblockrecorder.convert
